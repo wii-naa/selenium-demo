@@ -1,0 +1,15 @@
+id\anteraja\selenium\utils\RetryAnalyzer.class
+id\anteraja\selenium\base\TestListener.class
+id\anteraja\selenium\properties\ApplicationConfig.class
+id\anteraja\selenium\page\LandingPage.class
+id\anteraja\selenium\testCases\LoginCloudPropertiesTest.class
+id\anteraja\selenium\utils\Screenshots.class
+id\anteraja\selenium\page\LoginPage.class
+id\anteraja\selenium\utils\CustomActions.class
+id\anteraja\selenium\testCases\LoginTest.class
+id\anteraja\selenium\properties\JsonParser.class
+id\anteraja\selenium\base\BaseTest.class
+id\anteraja\selenium\utils\ConfigReader.class
+id\anteraja\selenium\page\ExceptionPage.class
+id\anteraja\selenium\testCases\ExceptionTest.class
+id\anteraja\selenium\utils\CloudProperties.class

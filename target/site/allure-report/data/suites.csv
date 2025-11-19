@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Tue Dec 17 15:00:21 ICT 2024","Tue Dec 17 15:00:22 ICT 2024","668","Regression Test","Referral Form Test","id.anteraja.selenium.testCases.LoginTest","id.anteraja.selenium.testCases.LoginTest","invalidPassword","invalidPassword","Test Login with invalid password"
+"failed","Tue Dec 17 15:02:39 ICT 2024","Tue Dec 17 15:02:40 ICT 2024","850","Regression Test","Referral Form Test","id.anteraja.selenium.testCases.LoginTest","id.anteraja.selenium.testCases.LoginTest","invalidUsername","invalidUsername","Test Login with invalid username"
+"passed","Tue Dec 17 15:00:36 ICT 2024","Tue Dec 17 15:00:39 ICT 2024","3149","Regression Test","Referral Form Test","id.anteraja.selenium.testCases.LoginTest","id.anteraja.selenium.testCases.LoginTest","validLogin","validLogin","Test Valid Login"

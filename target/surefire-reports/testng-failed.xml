@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="methods" name="Failed suite [Regression Test]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="id.anteraja.selenium.base.TestListener"/>
+  </listeners>
+  <test thread-count="2" parallel="methods" name="Referral Form Test(failed)" verbose="0">
+    <classes>
+      <class name="id.anteraja.selenium.testCases.LoginTest">
+        <methods>
+          <include name="setUP"/>
+          <include name="quit"/>
+          <include name="invalidUsername"/>
+        </methods>
+      </class> <!-- id.anteraja.selenium.testCases.LoginTest -->
+    </classes>
+  </test> <!-- Referral Form Test(failed) -->
+</suite> <!-- Failed suite [Regression Test] -->
